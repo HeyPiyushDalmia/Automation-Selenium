@@ -24,7 +24,15 @@ public class TableSortingDemo {
 	List<String> sortedList = originalList.stream().sorted().collect(Collectors.toList());
 	Assert.assertEquals(originalList, sortedList);
 	
+	List<String> price = names.stream().filter(s->s.getText().contains("Beans")).map(s->priceofVegetable(s)).collect(Collectors.toList());
+	price.forEach(s->System.out.print(s));
 	
 
 }
+
+	private static String priceofVegetable(WebElement s) {
+		// TODO Auto-generated method stub
+		String prices = s.findElement(By.xpath("following-sibiling::th[1]")).getText();
+		return prices;
+	}
 }
