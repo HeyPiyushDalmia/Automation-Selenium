@@ -1,18 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Regression Suite">  <!-- Test suite name-->
+
+<parameter name="URL" value="https://rahulshettyacademy.com/seleniumPractise/#/"/>
 	<test name="Bids">  <!-- Module name-->
 		<classes>
 			<class name="Bids.BidsCreation">
 				<methods>
-					<include name="bidCreatedSuccess" />
+				<!--	<include name="bidCreatedSuccess" /> -->
 				</methods>
 
 			</class>
 			<class
 				name="Bids.BidConvertandViewed">
 				<methods>
-					<exclude name="clientViewedBid" />
+				<!--	<exclude name="clientViewedBid" /> -->
 				</methods>
 			</class>
 		</classes>

@@ -1,39 +1,158 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="3" total="8" passed="5" failed="0" skipped="0">
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-18T23:17:46 IST" name="Regression Suite" finished-at="2026-07-18T23:17:46 IST" duration-ms="176">
+  <suite started-at="2026-07-19T23:24:34 IST" name="Regression Suite" finished-at="2026-07-19T23:24:34 IST" duration-ms="210">
     <groups>
+      <group name="smoke">
+        <method signature="BidConvertandViewed.clientViewedBid()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" name="clientViewedBid" class="Bids.BidConvertandViewed"/>
+        <method signature="BidsCreation.bidCreationPopUp()[pri:0, instance:Bids.BidsCreation@3d74bf60]" name="bidCreationPopUp" class="Bids.BidsCreation"/>
+      </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-07-18T23:17:46 IST" name="Bids" finished-at="2026-07-18T23:17:46 IST" duration-ms="67">
+    <test started-at="2026-07-19T23:24:34 IST" name="Bids" finished-at="2026-07-19T23:24:34 IST" duration-ms="107">
       <class name="Bids.BidsCreation">
-        <test-method signature="bidCreatedSuccess()[pri:0, instance:Bids.BidsCreation@1534f01b]" started-at="2026-07-18T23:17:46 IST" name="bidCreatedSuccess" finished-at="2026-07-18T23:17:46 IST" duration-ms="12" status="PASS">
+        <test-method signature="addBidIcon(java.lang.String)[pri:0, instance:Bids.BidsCreation@3d74bf60]" started-at="2026-07-19T23:24:34 IST" name="addBidIcon" finished-at="2026-07-19T23:24:34 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://rahulshettyacademy.com/seleniumPractise/#/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addBidIcon -->
+        <test-method signature="bidCreatedSuccess()[pri:0, instance:Bids.BidsCreation@3d74bf60]" started-at="2026-07-19T23:24:34 IST" name="bidCreatedSuccess" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- bidCreatedSuccess -->
+        <test-method signature="bidCreationPopUp()[pri:0, instance:Bids.BidsCreation@3d74bf60]" started-at="2026-07-19T23:24:34 IST" name="bidCreationPopUp" finished-at="2026-07-19T23:24:34 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bidCreationPopUp -->
       </class> <!-- Bids.BidsCreation -->
       <class name="Bids.BidConvertandViewed">
-        <test-method signature="clientViewedBidStaus()[pri:0, instance:Bids.BidConvertandViewed@79b06cab]" started-at="2026-07-18T23:17:46 IST" name="clientViewedBidStaus" finished-at="2026-07-18T23:17:46 IST" duration-ms="2" status="PASS">
+        <test-method is-config="true" signature="beforeMethodOperation()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="beforeMethodOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodOperation -->
+        <test-method signature="clientViewedBid()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="clientViewedBid" finished-at="2026-07-19T23:24:34 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clientViewedBid -->
+        <test-method is-config="true" signature="afterMethodOperation()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="afterMethodOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodOperation -->
+        <test-method is-config="true" signature="beforeMethodOperation()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="beforeMethodOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodOperation -->
+        <test-method signature="clientViewedBidStaus(java.lang.String,java.lang.String)[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="clientViewedBidStaus" data-provider="getData" finished-at="2026-07-19T23:24:34 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firstUserName]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firstPasssword]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clientViewedBidStaus -->
-        <test-method signature="convertBidOption()[pri:0, instance:Bids.BidConvertandViewed@79b06cab]" started-at="2026-07-18T23:17:46 IST" name="convertBidOption" finished-at="2026-07-18T23:17:46 IST" duration-ms="2" status="PASS">
+        <test-method is-config="true" signature="afterMethodOperation()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="afterMethodOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodOperation -->
+        <test-method is-config="true" signature="beforeMethodOperation()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="beforeMethodOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodOperation -->
+        <test-method signature="clientViewedBidStaus(java.lang.String,java.lang.String)[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="clientViewedBidStaus" data-provider="getData" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[secondUserName]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secondPasssword]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clientViewedBidStaus -->
+        <test-method is-config="true" signature="afterMethodOperation()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="afterMethodOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodOperation -->
+        <test-method is-config="true" signature="beforeMethodOperation()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="beforeMethodOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodOperation -->
+        <test-method signature="clientViewedBidStaus(java.lang.String,java.lang.String)[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="clientViewedBidStaus" data-provider="getData" finished-at="2026-07-19T23:24:34 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[thirdUserName]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[thirdPasssword]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clientViewedBidStaus -->
+        <test-method is-config="true" signature="afterMethodOperation()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="afterMethodOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodOperation -->
+        <test-method is-config="true" signature="beforeMethodOperation()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="beforeMethodOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodOperation -->
+        <test-method signature="convertBidOption()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="convertBidOption" finished-at="2026-07-19T23:24:34 IST" duration-ms="3" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- convertBidOption -->
+        <test-method is-config="true" signature="afterMethodOperation()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="afterMethodOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodOperation -->
       </class> <!-- Bids.BidConvertandViewed -->
     </test> <!-- Bids -->
-    <test started-at="2026-07-18T23:17:46 IST" name="Car Loan" finished-at="2026-07-18T23:17:46 IST" duration-ms="15">
+    <test started-at="2026-07-19T23:24:34 IST" name="Car Loan" finished-at="2026-07-19T23:24:34 IST" duration-ms="10">
       <class name="CarLoan.Signup">
-        <test-method signature="SignUpDetails()[pri:0, instance:CarLoan.Signup@41fbdac4]" started-at="2026-07-18T23:17:46 IST" name="SignUpDetails" finished-at="2026-07-18T23:17:46 IST" duration-ms="4" status="PASS">
+        <test-method signature="SignUpDetails()[pri:0, instance:CarLoan.Signup@7c729a55]" started-at="2026-07-19T23:24:34 IST" name="SignUpDetails" finished-at="2026-07-19T23:24:34 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- SignUpDetails -->
-        <test-method signature="afterSignup()[pri:0, instance:CarLoan.Signup@41fbdac4]" started-at="2026-07-18T23:17:46 IST" name="afterSignup" finished-at="2026-07-18T23:17:46 IST" duration-ms="1" status="PASS">
+        <test-method signature="afterSignup()[pri:0, instance:CarLoan.Signup@7c729a55]" started-at="2026-07-19T23:24:34 IST" name="afterSignup" finished-at="2026-07-19T23:24:34 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterSignup -->
       </class> <!-- CarLoan.Signup -->
+      <class name="Bids.BidsCreation">
+        <test-method is-config="true" signature="beforeSuiteOperation()[pri:0, instance:Bids.BidsCreation@3d74bf60]" started-at="2026-07-19T23:24:34 IST" name="beforeSuiteOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuiteOperation -->
+      </class> <!-- Bids.BidsCreation -->
+      <class name="Bids.BidConvertandViewed">
+        <test-method is-config="true" signature="afterSuiteOperation()[pri:0, instance:Bids.BidConvertandViewed@72f926e6]" started-at="2026-07-19T23:24:34 IST" name="afterSuiteOperation" finished-at="2026-07-19T23:24:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuiteOperation -->
+      </class> <!-- Bids.BidConvertandViewed -->
     </test> <!-- Car Loan -->
   </suite> <!-- Regression Suite -->
 </testng-results>

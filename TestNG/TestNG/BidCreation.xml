@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Regression Suite">  <!-- Test suite name-->
+	<test name="Bid Creation">
+	<packages>
+	<package name="BidsCreation"/>
+	
+	</packages>
+	
+	</test>
+
+</suite>
+
